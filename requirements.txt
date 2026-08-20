@@ -1,0 +1,2 @@
+# Agent Framework Requirements
+# No external dependencies required for basic functionality
